@@ -1,0 +1,94 @@
+{
+  "common": {
+    "appName": "VitalTrack",
+    "save": "儲存變更",
+    "cancel": "取消",
+    "loading": "載入中…",
+    "email": "電子郵件",
+    "password": "密碼",
+    "signIn": "登入",
+    "signOut": "登出",
+    "settings": "設定",
+    "back": "返回",
+    "optional": "選填"
+  },
+  "landing": {
+    "title": "VitalTrack",
+    "subtitle": "門市與顧客健康儀表板。",
+    "staffCta": "員工登入",
+    "customerCta": "顧客登入"
+  },
+  "signInStaff": {
+    "title": "員工登入",
+    "subtitle": "門市後台",
+    "switchToCustomer": "顧客登入 →"
+  },
+  "signInCustomer": {
+    "title": "我的進展",
+    "subtitle": "檢視指標與產品使用時間",
+    "switchToStaff": "員工登入 →"
+  },
+  "staffNav": { "customers": "客戶", "products": "產品" },
+  "customerNav": { "myProgress": "我的進展" },
+  "customers": {
+    "title": "客戶",
+    "new": "新增客戶",
+    "search": "搜尋客戶…",
+    "columns": {
+      "name": "姓名",
+      "advisor": "顧問",
+      "location": "門市",
+      "lastVisit": "上次到訪",
+      "account": "帳號"
+    }
+  },
+  "customerHub": {
+    "logVisit": "記錄到訪",
+    "editProfile": "編輯資料",
+    "invite": "邀請顧客",
+    "profileDetails": "詳細資料",
+    "profileHint": "電話、課程、基準資料等",
+    "range": { "1w": "1週", "1m": "1月", "3m": "3月", "6m": "6月", "1y": "1年", "all": "全部" },
+    "compare": "比較…",
+    "productsTitle": "產品使用",
+    "productsHelp": "色塊表示該時間範圍內使用的產品區間。",
+    "tableView": "表格檢視",
+    "resetZoom": "重設縮放"
+  },
+  "metrics": {
+    "weight": "體重",
+    "fat": "體脂率",
+    "water": "體水分",
+    "muscle": "肌肉",
+    "shape": "體型評分",
+    "metabolism": "代謝",
+    "bioAge": "身體年齡",
+    "bone": "骨量",
+    "visceral": "內臟脂肪"
+  },
+  "products": {
+    "title": "產品",
+    "add": "新增產品",
+    "columns": { "name": "名稱", "category": "類別", "sku": "SKU", "active": "啟用" }
+  },
+  "settings": {
+    "title": "設定",
+    "language": "語言",
+    "mass": "重量單位",
+    "kg": "公斤 (kg)",
+    "lb": "磅 (lb)",
+    "security": "安全",
+    "securityPlaceholder": "密碼與多因素驗證將在後續版本提供。"
+  },
+  "logVisit": {
+    "title": "記錄到訪",
+    "when": "日期與時間",
+    "note": "備註",
+    "save": "儲存"
+  },
+  "compare": {
+    "title": "指標比較",
+    "max": "最多選擇 4 項指標",
+    "reset": "重設選擇"
+  }
+}

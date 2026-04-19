@@ -1,0 +1,106 @@
+{
+  "common": {
+    "appName": "VitalTrack",
+    "save": "Save changes",
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "settings": "Settings",
+    "back": "Back",
+    "optional": "optional"
+  },
+  "landing": {
+    "title": "VitalTrack",
+    "subtitle": "Staff and customer health dashboards.",
+    "staffCta": "Staff login",
+    "customerCta": "Customer login"
+  },
+  "signInStaff": {
+    "title": "Staff sign in",
+    "subtitle": "Shop dashboard access",
+    "switchToCustomer": "Customer login →"
+  },
+  "signInCustomer": {
+    "title": "My progress",
+    "subtitle": "View your metrics and products",
+    "switchToStaff": "Staff login →"
+  },
+  "staffNav": {
+    "customers": "Customers",
+    "products": "Products"
+  },
+  "customerNav": {
+    "myProgress": "My progress"
+  },
+  "customers": {
+    "title": "Customers",
+    "new": "New customer",
+    "search": "Search customers…",
+    "columns": {
+      "name": "Name",
+      "advisor": "Advisor",
+      "location": "Location",
+      "lastVisit": "Last visit",
+      "account": "Account"
+    }
+  },
+  "customerHub": {
+    "logVisit": "Log visit",
+    "editProfile": "Edit profile",
+    "invite": "Invite customer",
+    "profileDetails": "Profile details",
+    "profileHint": "Phone, class schedule, baselines…",
+    "range": {
+      "1w": "1W",
+      "1m": "1M",
+      "3m": "3M",
+      "6m": "6M",
+      "1y": "1Y",
+      "all": "All"
+    },
+    "compare": "Compare…",
+    "productsTitle": "Product usage",
+    "productsHelp": "Bars show when each product was used in this time window.",
+    "tableView": "Table view",
+    "resetZoom": "Reset zoom"
+  },
+  "metrics": {
+    "weight": "Weight",
+    "fat": "Fat %",
+    "water": "Water %",
+    "muscle": "Muscle",
+    "shape": "Body shape",
+    "metabolism": "Metabolism",
+    "bioAge": "Biological age",
+    "bone": "Bone mass",
+    "visceral": "Internal fat"
+  },
+  "products": {
+    "title": "Products",
+    "add": "Add product",
+    "columns": { "name": "Name", "category": "Category", "sku": "SKU", "active": "Active" }
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "mass": "Mass display",
+    "kg": "Kilograms (kg)",
+    "lb": "Pounds (lb)",
+    "security": "Security",
+    "securityPlaceholder": "Password and MFA can be configured in a later release."
+  },
+  "logVisit": {
+    "title": "Log visit",
+    "when": "Date & time",
+    "note": "Note",
+    "save": "Save visit"
+  },
+  "compare": {
+    "title": "Compare metrics",
+    "max": "Select up to 4 metrics",
+    "reset": "Reset selection"
+  }
+}

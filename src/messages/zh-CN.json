@@ -1,0 +1,94 @@
+{
+  "common": {
+    "appName": "VitalTrack",
+    "save": "保存更改",
+    "cancel": "取消",
+    "loading": "加载中…",
+    "email": "邮箱",
+    "password": "密码",
+    "signIn": "登录",
+    "signOut": "退出",
+    "settings": "设置",
+    "back": "返回",
+    "optional": "选填"
+  },
+  "landing": {
+    "title": "VitalTrack",
+    "subtitle": "门店与顾客健康数据看板。",
+    "staffCta": "员工登录",
+    "customerCta": "顾客登录"
+  },
+  "signInStaff": {
+    "title": "员工登录",
+    "subtitle": "门店后台",
+    "switchToCustomer": "顾客登录 →"
+  },
+  "signInCustomer": {
+    "title": "我的进展",
+    "subtitle": "查看指标与产品使用时间",
+    "switchToStaff": "员工登录 →"
+  },
+  "staffNav": { "customers": "客户", "products": "产品" },
+  "customerNav": { "myProgress": "我的进展" },
+  "customers": {
+    "title": "客户",
+    "new": "新建客户",
+    "search": "搜索客户…",
+    "columns": {
+      "name": "姓名",
+      "advisor": "顾问",
+      "location": "门店",
+      "lastVisit": "上次到访",
+      "account": "账号"
+    }
+  },
+  "customerHub": {
+    "logVisit": "记录到访",
+    "editProfile": "编辑资料",
+    "invite": "邀请顾客",
+    "profileDetails": "详细资料",
+    "profileHint": "电话、课程、基线数据等",
+    "range": { "1w": "1周", "1m": "1月", "3m": "3月", "6m": "6月", "1y": "1年", "all": "全部" },
+    "compare": "对比…",
+    "productsTitle": "产品使用",
+    "productsHelp": "色块表示该时间范围内使用的产品区间。",
+    "tableView": "表格视图",
+    "resetZoom": "重置缩放"
+  },
+  "metrics": {
+    "weight": "体重",
+    "fat": "体脂率",
+    "water": "体水分",
+    "muscle": "肌肉",
+    "shape": "体型评分",
+    "metabolism": "代谢",
+    "bioAge": "身体年龄",
+    "bone": "骨量",
+    "visceral": "内脏脂肪"
+  },
+  "products": {
+    "title": "产品",
+    "add": "添加产品",
+    "columns": { "name": "名称", "category": "类别", "sku": "SKU", "active": "启用" }
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "mass": "重量单位",
+    "kg": "千克 (kg)",
+    "lb": "磅 (lb)",
+    "security": "安全",
+    "securityPlaceholder": "密码与多因素验证将在后续版本提供。"
+  },
+  "logVisit": {
+    "title": "记录到访",
+    "when": "日期与时间",
+    "note": "备注",
+    "save": "保存"
+  },
+  "compare": {
+    "title": "指标对比",
+    "max": "最多选择 4 项指标",
+    "reset": "重置选择"
+  }
+}

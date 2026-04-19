@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HealthTrack (VitalTrack)
 
-## Getting Started
+Next.js health shop app: **staff** roster and customer dashboards, **customer** portal with the same metric + Gantt layout, **en / zh-CN / zh-TW** via `next-intl`, **sage wellness** UI, **Chart.js** (client-only bundle) with zoom, **Supabase** wiring (optional demo mode).
 
-First, run the development server:
+## Location
+
+`C:\Users\Charles\Documents\CodingProjects\HealthTrack`
+
+## Run locally
 
 ```bash
+cd C:\Users\Charles\Documents\CodingProjects\HealthTrack
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000/en](http://localhost:3000/en) (middleware redirects to a locale).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Copy `.env.example` to `.env.local` and add your Supabase project URL and anon key. If they are **missing**, sign-in forms still work in **demo mode** and navigate to the UI without real auth.
 
-## Learn More
+## Database
 
-To learn more about Next.js, take a look at the following resources:
+See [supabase/migrations/001_initial.sql](supabase/migrations/001_initial.sql) for a starter schema. Apply in the Supabase SQL editor, then implement RLS policies for `staff_users` vs `customers.auth_user_id`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Main routes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Area | Path |
+|------|------|
+| Landing | `/[locale]` |
+| Staff sign-in | `/[locale]/staff/sign-in` |
+| Customers | `/[locale]/staff/customers` |
+| Customer hub | `/[locale]/staff/customers/[id]` |
+| Products | `/[locale]/staff/products` |
+| Staff settings | `/[locale]/staff/settings` |
+| Customer sign-in | `/[locale]/me/sign-in` |
+| Customer dashboard | `/[locale]/me` |
+| Customer settings | `/[locale]/me/settings` |
 
-## Deploy on Vercel
+## Next steps
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Wire Supabase Auth + RLS and replace demo data with queries.
+- Persist settings (locale, mass unit) to `staff_users` / `customers`.
+- Implement “Log visit” and “Compare” API + DB writes.
+- Deploy to Vercel with the same env vars.
